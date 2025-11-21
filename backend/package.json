@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Flask backend for StudyBuddy application, integrating RedisVL, OpenRouter, Lightpanda, and Sanity.",
+  "type": "module",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@lightpanda/browser": "^1.0.1",
+    "puppeteer-core": "^24.31.0"
+  }
+}
